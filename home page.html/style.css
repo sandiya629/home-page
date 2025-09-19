@@ -1,0 +1,55 @@
+{
+        margin: 0;
+        padding: 0;
+    }
+
+    container-box {
+        border: 1px solid black;
+    }
+
+    btn-hover;
+
+    hover {
+        color: blue(226, 197, 12);
+        background-color: blueviolet !important
+    }
+
+    #navbar supportedcontent a:hover {
+        border-bottom;
+        2px solid red;
+        color: red !important
+    }
+
+    sticky-top {
+        position: sticky;
+        top: 0;
+        Zindex: 1020;
+    }
+
+    card-img-top {
+        height: 200px;
+        object-fit: cover;
+    }
+
+    shadow-lg {
+        width: 50%;
+        margin-left: 25%;
+    }
+
+    about-gradient {
+        background: linear-gradient(90deg, red 0%, red 100%);
+        border-radius;
+        20px;
+        color: red;
+        padding: 2.5rem;
+    }
+
+    about1-gradient {
+        background: linear-gradient(90);
+        border-radius;
+        20px;
+        color;
+        red;
+        padding: 2.5rem;
+    }
+    
